@@ -181,12 +181,12 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
 .vc{flex:0 0 74%;max-width:330px;scroll-snap-align:start}
 .vbox{position:relative;border-radius:20px;overflow:hidden;background:#000;aspect-ratio:9/16;box-shadow:0 30px 50px -30px rgba(11,15,22,.6)}
 .vbox video{width:100%;height:100%;object-fit:cover;display:block}
-.vplay{position:absolute;inset:0;display:flex;align-items:flex-end;padding:18px;background:linear-gradient(transparent 55%,rgba(0,0,0,.7));border:0;cursor:pointer;color:#fff;text-align:left;font:inherit}
-.vplay span{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.06em}
+.vplay{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:14px;padding:20px;background:linear-gradient(rgba(11,15,22,0) 32%,rgba(11,15,22,.9) 50%,rgba(11,15,22,1) 57%);border:0;cursor:pointer;color:#fff;text-align:left;font:inherit}
+.vplay em{font-family:var(--it);font-style:italic;font-size:27px;line-height:1.08;color:#fff}.vplay span{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.06em}
 .vplay i{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;flex:none}
 .vplay i::after{content:"";border-left:13px solid #0b0f16;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px}
 .vc h3{font-weight:500;font-size:15px;margin-top:14px;line-height:1.35}
-.vc p{font-size:13.5px;color:var(--muted);margin-top:4px}
+.vc p{font-size:13.5px;color:var(--muted);margin-top:12px}
 </style>
 <section class="vids" id="videos"><div class="hd">
   <div class="eyebrow rv">Na voz dele</div>
@@ -194,8 +194,8 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
   <p class="lead rv">Dois minutos que explicam mais do que qualquer texto. Vídeos gravados pelo próprio Dr. Samuel.</p>
   </div>
   <div class="vrow rv">
-    <div class="vc"><div class="vbox"><video src="video-delegacia.mp4" poster="poster-delegacia.jpg" preload="none" playsinline></video><button class="vplay" aria-label="Assistir: Inocente na delegacia sozinho"><span><i></i>Assistir · 1 min</span></button></div><h3>Inocente na delegacia, sozinho?</h3><p>Seus direitos na fase de investigação.</p></div>
-    <div class="vc"><div class="vbox"><video src="video-preventiva.mp4" poster="poster-preventiva.jpg" preload="none" playsinline></video><button class="vplay" aria-label="Assistir: Prisão preventiva não é condenação"><span><i></i>Assistir · 1 min</span></button></div><h3>Prisão preventiva não é condenação</h3><p>O que fazer quando a liberdade está em jogo.</p></div>
+    <div class="vc"><div class="vbox"><video src="video-delegacia.mp4" poster="poster-delegacia.jpg" preload="none" playsinline></video><button class="vplay" aria-label="Assistir: Inocente na delegacia sozinho"><em>Inocente na delegacia, sozinho?</em><span><i></i>Assistir · 1 min</span></button></div><p>Seus direitos na fase de investigação.</p></div>
+    <div class="vc"><div class="vbox"><video src="video-preventiva.mp4" poster="poster-preventiva.jpg" preload="none" playsinline></video><button class="vplay" aria-label="Assistir: Prisão preventiva não é condenação"><em>Prisão preventiva não é condenação.</em><span><i></i>Assistir · 1 min</span></button></div><p>O que fazer quando a liberdade está em jogo.</p></div>
   </div>
 </section>
 

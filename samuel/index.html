@@ -127,10 +127,53 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
   <p class="tag">Quando a liberdade está em jogo, cada detalhe importa.</p>
   <div class="chips"><span class="chip" id="oabChip" hidden><b data-txt="oab"></b></span><span class="chip"><b>24h</b> plantão</span><span class="chip">Penal e Processo Penal</span><span class="chip"><b>Sigilo</b> absoluto</span></div>
   <div class="stack">
-    <a class="btn b-bone wi" data-wa="Olá, Dr. Samuel! Vim pela página e preciso de um advogado criminalista.">Preciso de um advogado<span class="arr">→</span></a>
-    <a class="btn b-line" data-tel href="#">Ligar agora · <span data-txt="telFmt"></span><span class="arr">→</span></a>
+    <a class="btn b-bone wi" data-wa="Olá, Dr. Samuel! Vim pela página e preciso de um advogado criminalista.">Falar com o advogado agora<span class="arr">→</span></a>
+    <a class="btn b-line" data-tel href="#">Ligar · <span data-txt="telFmt"></span><span class="arr">→</span></a>
   </div>
 </header>
+
+<style>
+.intent{background:var(--navy);color:var(--bone);padding:6px 22px 34px}
+.intent .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:14px}
+.intent h2{font-size:30px;margin:0}
+.intent .hd small{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--oak2);white-space:nowrap}
+.ig{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ig a{display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:96px;padding:14px;border-radius:16px;border:1px solid var(--lineL);background:rgba(239,233,225,.04);font-size:14.5px;line-height:1.25;transition:transform .25s,border-color .25s,background-color .25s}
+.ig a:active{transform:scale(.97)}.ig a:hover{border-color:var(--oak2);background:rgba(216,176,124,.1)}
+.ig a small{font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;opacity:.65}
+.ig a.urg{grid-column:1/-1;min-height:84px;flex-direction:row;align-items:center;background:#5e1c1c;border-color:rgba(240,201,168,.45)}
+.ig a.urg b{font-weight:500;font-size:16.5px}.ig a.urg small{opacity:.85;color:#f0c9a8}
+.ig a.urg .pd{width:10px;height:10px;border-radius:50%;background:#ff8a70;box-shadow:0 0 0 0 rgba(255,138,112,.6);animation:pd 1.6s infinite;flex:none}
+@keyframes pd{70%{box-shadow:0 0 0 12px rgba(255,138,112,0)}100%{box-shadow:0 0 0 0 rgba(255,138,112,0)}}
+.ig .arr{font-weight:300;opacity:.7}
+.trust{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;font-size:12px;opacity:.7;text-align:center}
+.proof{background:var(--navy2);color:var(--bone);padding:22px 0 24px;border-top:1px solid var(--lineL);border-bottom:1px solid var(--lineL)}
+.proof .t{font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:var(--oak2);padding:0 22px 12px}
+.pr{display:flex;gap:10px;overflow-x:auto;padding:0 22px;scrollbar-width:none;scroll-snap-type:x mandatory}.pr::-webkit-scrollbar{display:none}
+.pr div{flex:0 0 72%;scroll-snap-align:start;border-left:1px solid var(--oak);padding:2px 0 2px 14px}
+.pr b{display:block;font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.pr span{font-size:14px;color:rgba(239,233,225,.75);line-height:1.4;display:block;margin-top:4px}
+</style>
+<section class="intent" id="aconteceu" style="padding-top:6px">
+  <div class="hd"><h2><span class="it" style="color:var(--oak2)">O que</span> aconteceu?</h2><small>Resposta 24h</small></div>
+  <div class="ig">
+    <a class="urg" data-wa="URGENTE — Dr. Samuel, alguém da minha família acabou de ser preso. Preciso de um advogado agora."><span class="pd"></span><span style="flex:1"><b>Alguém foi preso agora</b><br><small>Prioridade máxima · flagrante e custódia</small></span><span class="arr">→</span></a>
+    <a data-wa="Olá, Dr. Samuel! Recebi uma intimação e preciso de orientação."><small>Investigação</small>Recebi uma intimação<span class="arr">→</span></a>
+    <a data-wa="Olá, Dr. Samuel! Já tenho um processo criminal e quero uma análise do caso."><small>Processo</small>Já tenho um processo<span class="arr">→</span></a>
+    <a data-wa="Olá, Dr. Samuel! Meu caso vai a júri e preciso de defesa."><small>Júri</small>Meu caso vai a júri<span class="arr">→</span></a>
+    <a data-wa="Olá, Dr. Samuel! Fui vítima de um crime e quero acompanhar o processo."><small>Vítima</small>Fui vítima de um crime<span class="arr">→</span></a>
+  </div>
+  <p class="trust"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Conversa sob sigilo profissional · direto pelo WhatsApp</p>
+</section>
+<div class="proof">
+  <div class="t">Reconhecimento</div>
+  <div class="pr">
+    <div><b>Tribunal do Júri</b><span>Defesa em caso de 1.794 páginas, em São Gonçalo do Amarante</span></div>
+    <div><b>Na TV · InterTV</b><span>Ouvido pelo RNTV como advogado de defesa em júri de grande repercussão em Natal</span></div>
+    <div><b>IBCCRIM</b><span>Coordenação no Rio Grande do Norte</span></div>
+    <div><b>OAB/RN</b><span>Comissão de Investigação Defensiva</span></div>
+  </div>
+</div>
 
 <style>
 .dest{background:var(--navy);color:var(--bone);padding:8px 0 40px}
@@ -210,13 +253,42 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
   </ol>
   <figure class="team rv"><img src="juri-banca.jpg" alt="A banca de defesa reunida no plenário após o julgamento" loading="lazy"><figcaption>A banca de defesa, com a Defensoria Pública e colegas advogados, no dia do julgamento.</figcaption></figure>
   <div class="press rv"><small class="h">Repercussão na imprensa</small>
+    <div class="pc"><b>InterTV · RNTV</b><span>Ouvido como advogado de defesa em outro júri de grande repercussão em Natal</span><i>▶</i></div>
     <a class="pc" href="https://agorarn.com.br/ultimas/policial-penal-que-estava-de-folga-e-morto-apos-troca-de-tiros-na-grande-natal/" target="_blank" rel="noopener"><b>Agora RN · 18/03/2023</b><span>O crime em São Gonçalo do Amarante, durante a onda de ataques</span><i>↗</i></a>
     <a class="pc" href="https://www.tnh1.com.br/noticia/nid/policial-penal-e-morto-em-mais-uma-noite-de-atentados-no-rio-grande-do-norte/" target="_blank" rel="noopener"><b>Folhapress · 18/03/2023</b><span>Cobertura nacional da quinta noite de atentados no RN</span><i>↗</i></a>
     <a class="pc" href="https://www.conjur.com.br/?p=337948" target="_blank" rel="noopener"><b>ConJur · 18/03/2023</b><span>A escalada de ataques e as mais de cem prisões no estado</span><i>↗</i></a>
   </div>
   <p class="q2 rv">“A justiça prevaleceu.”</p>
   <div class="sig rv" style="color:rgba(239,233,225,.7)">Dr. Samuel Abrantes</div>
+  <a class="btn b-bone wi rv" style="margin-top:22px" data-wa="Olá, Dr. Samuel! Vi o caso do Júri na página e quero falar sobre o meu caso.">Quero essa defesa no meu caso<span class="arr">→</span></a>
   <p class="fine rv">Defesa realizada em banca com a Defensoria Pública e outros colegas advogados. Caso divulgado publicamente pelo próprio advogado. Cada caso tem suas particularidades, e resultados anteriores não garantem resultados futuros.</p>
+</section>
+
+<style>
+.pz .sits{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:28px}
+.pz .sits button{min-height:58px;padding:12px;border-radius:14px;border:1px solid var(--lineL);background:none;font:400 13.5px var(--sans);line-height:1.25;cursor:pointer;text-align:left;transition:all .25s}
+.pz .sits button[aria-pressed=true]{background:var(--bone);color:var(--navy);border-color:var(--bone)}
+.pz .box{border:1px solid var(--lineL);border-radius:22px;padding:24px;margin-top:12px;background:rgba(239,233,225,.05)}
+.pz h3{font-family:var(--it);font-style:italic;font-weight:400;font-size:30px;line-height:1.05;margin-bottom:16px}
+.pz .col small{font-size:10px;letter-spacing:.34em;text-transform:uppercase;display:block;margin:6px 0 6px}
+.pz .col.y small{color:#9fd7b0}.pz .col.n small{color:#e6a08a}
+.pz ul{list-style:none;margin-bottom:14px}.pz li{padding:10px 0 10px 24px;border-top:1px solid var(--lineL);position:relative;font-size:15px}
+.pz .y li::before{content:"✓";position:absolute;left:0;top:10px;color:#9fd7b0}.pz .n li::before{content:"✕";position:absolute;left:0;top:10px;color:#e6a08a}
+.pz .fine{font-size:12px;opacity:.55;margin-top:16px}
+.pz .box.sw{animation:sw .5s cubic-bezier(.2,.8,.2,1)}
+</style>
+<section class="pz dark" id="agora">
+  <div class="eyebrow rv">Guia de emergência</div>
+  <h2 class="rv">Aconteceu <b>agora.</b><br><span class="it">E agora?</span></h2>
+  <p class="lead rv">Escolha a situação e veja o que fazer, e o que evitar, nos primeiros minutos.</p>
+  <div class="sits rv" id="sits"></div>
+  <div class="box rv" id="gbox">
+    <h3 id="gT"></h3>
+    <div class="col y"><small>Faça</small><ul id="gY"></ul></div>
+    <div class="col n"><small>Evite</small><ul id="gN"></ul></div>
+    <a class="btn b-bone wi" id="gB" target="_blank" rel="noopener">Falar com o plantão agora<span class="arr">→</span></a>
+    <p class="fine">Orientação geral, não substitui a análise do caso. O direito ao silêncio e à assistência de advogado está no art. 5º, LXIII, da Constituição.</p>
+  </div>
 </section>
 
 <style>
@@ -261,6 +333,7 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
   <p class="lead rv">Toque no cartão para virar. Na hora do susto, muita gente toma decisões com base no que ouviu falar.</p>
   <div class="row rv" id="mvRow"></div>
   <div class="n">Deslize · toque para virar</div>
+  <a class="btn b-line wi rv" style="margin-top:26px" data-wa="Olá, Dr. Samuel! Tenho uma dúvida sobre os meus direitos.">Tirar minha dúvida com o advogado<span class="arr">→</span></a>
 </section>
 
 <style>
@@ -286,51 +359,6 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
 </section>
 
 <style>
-.pz .sits{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:28px}
-.pz .sits button{min-height:58px;padding:12px;border-radius:14px;border:1px solid var(--lineL);background:none;font:400 13.5px var(--sans);line-height:1.25;cursor:pointer;text-align:left;transition:all .25s}
-.pz .sits button[aria-pressed=true]{background:var(--bone);color:var(--navy);border-color:var(--bone)}
-.pz .box{border:1px solid var(--lineL);border-radius:22px;padding:24px;margin-top:12px;background:rgba(239,233,225,.05)}
-.pz h3{font-family:var(--it);font-style:italic;font-weight:400;font-size:30px;line-height:1.05;margin-bottom:16px}
-.pz .col small{font-size:10px;letter-spacing:.34em;text-transform:uppercase;display:block;margin:6px 0 6px}
-.pz .col.y small{color:#9fd7b0}.pz .col.n small{color:#e6a08a}
-.pz ul{list-style:none;margin-bottom:14px}.pz li{padding:10px 0 10px 24px;border-top:1px solid var(--lineL);position:relative;font-size:15px}
-.pz .y li::before{content:"✓";position:absolute;left:0;top:10px;color:#9fd7b0}.pz .n li::before{content:"✕";position:absolute;left:0;top:10px;color:#e6a08a}
-.pz .fine{font-size:12px;opacity:.55;margin-top:16px}
-.pz .box.sw{animation:sw .5s cubic-bezier(.2,.8,.2,1)}
-</style>
-<section class="pz dark" id="agora">
-  <div class="eyebrow rv">Guia de emergência</div>
-  <h2 class="rv">Aconteceu <b>agora.</b><br><span class="it">E agora?</span></h2>
-  <p class="lead rv">Escolha a situação e veja o que fazer, e o que evitar, nos primeiros minutos.</p>
-  <div class="sits rv" id="sits"></div>
-  <div class="box rv" id="gbox">
-    <h3 id="gT"></h3>
-    <div class="col y"><small>Faça</small><ul id="gY"></ul></div>
-    <div class="col n"><small>Evite</small><ul id="gN"></ul></div>
-    <a class="btn b-bone wi" id="gB" target="_blank" rel="noopener">Falar com o plantão agora<span class="arr">→</span></a>
-    <p class="fine">Orientação geral, não substitui a análise do caso. O direito ao silêncio e à assistência de advogado está no art. 5º, LXIII, da Constituição.</p>
-  </div>
-</section>
-
-<style>
-.stp{counter-reset:s;margin-top:30px}
-.stp div{display:grid;grid-template-columns:54px 1fr;gap:6px;padding:20px 0;border-top:1px solid var(--line)}
-.stp div:last-child{border-bottom:1px solid var(--line)}
-.stp div::before{counter-increment:s;content:counter(s);font-family:var(--it);font-style:italic;font-size:38px;line-height:1;color:var(--oak)}
-.stp h3{font-weight:500;font-size:14px;letter-spacing:.18em;text-transform:uppercase}.stp p{color:var(--muted);font-size:15px;grid-column:2}
-</style>
-<section id="como">
-  <div class="eyebrow rv">Como funciona</div>
-  <h2 class="rv">Método, <span class="it">sigilo</span><br><b>e presença</b></h2>
-  <div class="stp">
-    <div class="rv"><h3>Primeiro contato</h3><p>Plantão 24h por WhatsApp ou telefone. Tudo o que você contar fica sob sigilo profissional.</p></div>
-    <div class="rv"><h3>Atuação imediata</h3><p>Delegacia, audiência de custódia e pedidos de liberdade: a defesa entra no primeiro momento.</p></div>
-    <div class="rv"><h3>Estratégia</h3><p>O Dr. Samuel estuda os autos, define a tese de defesa e explica os caminhos, com os riscos de cada um.</p></div>
-    <div class="rv"><h3>Até o fim</h3><p>Acompanhamento em todas as instâncias, do primeiro grau aos tribunais superiores.</p></div>
-  </div>
-</section>
-
-<style>
 .quiz .box{background:rgba(239,234,225,.05);border:1px solid var(--lineL);border-radius:22px;padding:24px;margin-top:28px}
 .bar2{height:1px;background:var(--lineL);margin-bottom:22px}.bar2 i{display:block;height:100%;width:0;background:var(--oak2);transition:width .6s}
 .q{font-family:var(--it);font-style:italic;font-size:28px;line-height:1.1;margin-bottom:16px}
@@ -350,6 +378,24 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
     <div class="bar2"><i id="pb"></i></div>
     <div id="qz"></div>
     <div class="res" id="rs"><div class="eyebrow">Seu próximo passo</div><h3 id="rt"></h3><p id="rp"></p><a class="btn b-bone" id="rb" target="_blank" rel="noopener">Enviar para o Dr. Samuel<span class="arr">→</span></a><button class="again" id="ag">Refazer</button></div>
+  </div>
+</section>
+
+<style>
+.stp{counter-reset:s;margin-top:30px}
+.stp div{display:grid;grid-template-columns:54px 1fr;gap:6px;padding:20px 0;border-top:1px solid var(--line)}
+.stp div:last-child{border-bottom:1px solid var(--line)}
+.stp div::before{counter-increment:s;content:counter(s);font-family:var(--it);font-style:italic;font-size:38px;line-height:1;color:var(--oak)}
+.stp h3{font-weight:500;font-size:14px;letter-spacing:.18em;text-transform:uppercase}.stp p{color:var(--muted);font-size:15px;grid-column:2}
+</style>
+<section id="como">
+  <div class="eyebrow rv">Como funciona</div>
+  <h2 class="rv">Método, <span class="it">sigilo</span><br><b>e presença</b></h2>
+  <div class="stp">
+    <div class="rv"><h3>Primeiro contato</h3><p>Plantão 24h por WhatsApp ou telefone. Tudo o que você contar fica sob sigilo profissional.</p></div>
+    <div class="rv"><h3>Atuação imediata</h3><p>Delegacia, audiência de custódia e pedidos de liberdade: a defesa entra no primeiro momento.</p></div>
+    <div class="rv"><h3>Estratégia</h3><p>O Dr. Samuel estuda os autos, define a tese de defesa e explica os caminhos, com os riscos de cada um.</p></div>
+    <div class="rv"><h3>Até o fim</h3><p>Acompanhamento em todas as instâncias, do primeiro grau aos tribunais superiores.</p></div>
   </div>
 </section>
 
@@ -436,8 +482,8 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
 .end .lead{margin:0 auto 26px}
 .end .fine{font-size:11.5px;opacity:.5;margin-top:34px;line-height:1.7}
 .end .cr{font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;opacity:.4;margin-top:18px}
-.float{position:fixed;left:50%;bottom:14px;width:min(476px,calc(100% - 28px));transform:translate(-50%,120%);z-index:90;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
-.float.on{transform:translate(-50%,0)}
+.dock{position:fixed;left:50%;bottom:12px;width:min(480px,calc(100% - 24px));transform:translate(-50%,140%);z-index:90;transition:transform .6s cubic-bezier(.2,.8,.2,1);display:grid;grid-template-columns:1fr 58px;gap:8px;padding:6px;border-radius:20px;background:rgba(21,18,15,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--lineL)}
+.dock.on{transform:translate(-50%,0)}.dock .btn{min-height:52px}.b-tel{background:#2f7a4c;color:#fff;padding:0}.b-tel svg{width:22px;height:22px}
 </style>
 <footer class="end">
   <div class="ph"><img src="sam-tribuna-v.jpg" alt=""></div>
@@ -450,7 +496,7 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
   <p class="fine">Samuel Abrantes · Advocacia Criminal · <span data-txt="oab">Natal/RN</span><br>Conteúdo informativo, nos termos do Código de Ética e Disciplina da OAB.<br>Cada caso depende de análise individual. © <span data-year></span></p>
 </footer>
 </div>
-<a class="btn b-bone float wi" id="fl" data-wa="Olá, Dr. Samuel! Vim pela página e preciso de um advogado criminalista.">Falar com o advogado · 24h</a>
+<div class="dock" id="fl"><a class="btn b-bone wi" data-wa="Olá, Dr. Samuel! Vim pela página e preciso de um advogado criminalista.">WhatsApp 24h</a><a class="btn b-tel" data-tel href="#" aria-label="Ligar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a></div>
 
 <script src="app.js"></script>
 <script>
@@ -458,7 +504,7 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
   const $=id=>document.getElementById(id);
   if(CFG.oab)$("oabChip").hidden=false;
   if(!/claude/.test(location.hostname)){$("mapF").src="https://www.google.com/maps?q="+encodeURIComponent(CFG.endereco||"Themis Tower, Lagoa Nova, Natal RN")+"&output=embed";$("mapF").hidden=false;}
-  addEventListener("scroll",()=>$("fl").classList.toggle("on",scrollY>620&&innerHeight+scrollY<document.body.scrollHeight-500),{passive:true});
+  addEventListener("scroll",()=>$("fl").classList.toggle("on",scrollY>420&&innerHeight+scrollY<document.body.scrollHeight-420),{passive:true});
 
   /* DESTAQUES */
   const ST=[

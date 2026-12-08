@@ -197,6 +197,37 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
 </section>
 
 <style>
+.caso{background:#5e1c1c;color:var(--bone);overflow:hidden}
+.caso .ph{position:relative;border-radius:22px;overflow:hidden;margin:30px 0 0;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.caso .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.caso .ph figcaption{position:absolute;left:14px;bottom:14px;font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;padding:7px 12px;border-radius:99px;background:rgba(248,244,238,.92);color:#3a1212;font-weight:500}
+.caso .big{font-weight:200;font-size:clamp(64px,19vw,96px);line-height:.9;letter-spacing:-.02em;margin-top:30px}
+.caso .big small{display:block;font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;font-weight:400;opacity:.75;margin-top:10px}
+.caso .eyebrow{color:#f0c9a8}.caso h2 .it{color:#f0c9a8}
+.caso ol{list-style:none;counter-reset:c;margin-top:26px}
+.caso li{counter-increment:c;display:grid;grid-template-columns:44px 1fr;gap:4px;padding:16px 0;border-top:1px solid rgba(239,233,225,.2);font-size:15px;color:rgba(239,233,225,.85)}
+.caso li::before{content:counter(c,upper-roman);font-family:var(--it);font-style:italic;font-size:22px;color:#f0c9a8;line-height:1.1}
+.caso .q2{font-family:var(--it);font-style:italic;font-size:40px;line-height:1.05;margin:28px 0 8px}
+.caso .fine{font-size:12px;opacity:.6;margin-top:18px}
+</style>
+<section class="caso" id="caso">
+  <div class="eyebrow rv">No plenário do Júri</div>
+  <h2 class="rv">Um caso de <span class="it">clamor</span><br><b>social</b></h2>
+  <p class="lead rv" style="color:rgba(239,233,225,.78)">Chamado para assumir a defesa em um caso ligado à onda de ataques no Rio Grande do Norte, em 2023, que levou ao Tribunal do Júri de São Gonçalo do Amarante um grupo apontado como mandante do crime.</p>
+  <figure class="ph rv"><img src="sam-juri.jpg" alt="Dr. Samuel Abrantes de beca no plenário do Júri"><figcaption>Júri · São Gonçalo do Amarante</figcaption></figure>
+  <div class="big rv">1.794<small>páginas de processo, lidas uma a uma</small></div>
+  <ol class="rv">
+    <li>Análise minuciosa dos autos e de todos os depoimentos.</li>
+    <li>Antes do plenário, documentos esquecidos no processo foram levados ao Ministério Público.</li>
+    <li>No plenário, a tese de que no Direito Penal não existe responsabilidade objetiva: ninguém paga pelo erro de outro.</li>
+    <li>O júri não condenou o grupo apontado como mandante.</li>
+  </ol>
+  <p class="q2 rv">“A justiça prevaleceu.”</p>
+  <div class="sig rv" style="color:rgba(239,233,225,.7)">Dr. Samuel Abrantes</div>
+  <p class="fine rv">Defesa realizada em banca com a Defensoria Pública e outros colegas advogados. Caso divulgado publicamente pelo próprio advogado. Cada caso tem suas particularidades, e resultados anteriores não garantem resultados futuros.</p>
+</section>
+
+<style>
 .mv .row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:30px -22px 0;padding:0 22px 10px;scrollbar-width:none}.mv .row::-webkit-scrollbar{display:none}
 .fc{flex:0 0 82%;scroll-snap-align:center;height:330px;perspective:1200px;background:none;border:0;cursor:pointer;text-align:left}
 .fc .inn{position:relative;width:100%;height:100%;transition:transform .8s cubic-bezier(.3,.8,.2,1);transform-style:preserve-3d}
@@ -362,6 +393,7 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
     <a class="lk m rv" href="site.html"><b>Site oficial</b><small>Áreas de atuação, trajetória e contato</small><i>→</i></a>
     <a class="lk rv" data-tel href="#"><b>Plantão 24h</b><small data-txt="telFmt"></small><i>→</i></a>
     <a class="lk rv" data-cfg="igEscritorio" href="#"><b>@s.a.advocaciacriminal</b><small>Instagram do escritório</small><i>→</i></a>
+    <a class="lk rv" data-cfg="igPessoal" href="#"><b>@_samuelabrantes</b><small>Instagram pessoal · bastidores dos casos</small><i>→</i></a>
     <a class="lk rv" data-cfg="linkedin" href="#"><b>LinkedIn</b><small>Trajetória profissional</small><i>→</i></a>
   </div>
 </section>
@@ -419,17 +451,19 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
   const ST=[
     {n:"Plantão 24h",img:"sam-tribuna-v.jpg",pos:"46% 0",k:"Plantão 24h",t:"Prisão não espera horário.",p:"Flagrante, delegacia, audiência de custódia: o atendimento é 24 horas, inclusive fins de semana e feriados.",b:"Chamar agora",h:()=>waLink("Olá, Dr. Samuel! Vi o plantão 24h na página e preciso de atendimento agora.")},
     {n:"Quem é",img:"sam-stf.jpg",pos:"62% 40%",k:"Quem é",t:"Penal e Processo Penal.",p:"Coordena o IBCCRIM no Rio Grande do Norte e integra a Comissão de Investigação Defensiva da OAB/RN.",b:"Conhecer a trajetória",h:()=>"site.html#sobre"},
+    {n:"Júri",img:"sam-juri.jpg",pos:"50% 8%",k:"Tribunal do Júri",t:"1.794 páginas. Uma tese.",p:"No plenário de São Gonçalo do Amarante, a defesa sustentou que ninguém paga pelo erro de outro. O júri não condenou o grupo apontado como mandante.",b:"Ver o caso",h:()=>"#caso"},
     {n:"Brasília",img:"stf.jpg",pos:"50% 50%",k:"Instâncias",t:"Até a última instância.",p:"Recursos e habeas corpus nos tribunais do Rio Grande do Norte e nos tribunais superiores, em Brasília.",b:"Ver áreas de atuação",h:()=>"site.html#areas"},
     {n:"Sigilo",img:"sam-tribuna.jpg",pos:"70% 30%",k:"Sigilo",t:"Fica entre vocês.",p:"O sigilo profissional é dever do advogado e uma garantia sua. Converse sem medo.",b:"Conversar em sigilo",h:()=>waLink("Olá, Dr. Samuel! Gostaria de conversar sobre uma situação, em sigilo.")},
     {n:"Onde",img:"sam-stf.jpg",pos:"30% 60%",k:"Onde atende",t:"Themis Tower, Lagoa Nova.",p:"Escritório em Natal/RN, com atuação em todo o país.",b:"Como chegar",h:()=>document.querySelector("[data-maps]").href}
   ];
   $("sts").innerHTML=ST.map((s,i)=>'<button class="stb" data-i="'+i+'"><span class="r"><span><img src="'+s.img+'" alt="" style="object-position:'+s.pos+'"></span></span>'+s.n+'</button>').join("");
   let si=0,tm;
-  const show=i=>{si=i;const s=ST[i];$("stImg").src=s.img;$("stImg").style.objectPosition=s.pos;$("stK").textContent=s.k;$("stT").textContent=s.t;$("stP").textContent=s.p;$("stB").innerHTML=s.b+'<span class="arr">→</span>';$("stB").href=s.h();
+  const show=i=>{si=i;const s=ST[i];$("stImg").src=s.img;$("stImg").style.objectPosition=s.pos;$("stK").textContent=s.k;$("stT").textContent=s.t;$("stP").textContent=s.p;$("stB").innerHTML=s.b+'<span class="arr">→</span>';const hh=s.h();$("stB").href=hh;$("stB").target=hh.startsWith("#")?"_self":"_blank";
     $("stPg").innerHTML=ST.map((_,j)=>'<i class="'+(j<i?"done":j===i?"cur":"")+'"></i>').join("");clearTimeout(tm);tm=setTimeout(()=>i<ST.length-1?show(i+1):close(),7000);};
   const close=()=>{clearTimeout(tm);$("story").classList.remove("on");document.body.classList.remove("lock");};
   $("sts").addEventListener("click",e=>{const b=e.target.closest(".stb");if(!b)return;$("story").classList.add("on");document.body.classList.add("lock");show(+b.dataset.i);});
   $("stX").addEventListener("click",close);
+  $("stB").addEventListener("click",()=>{if($("stB").target==="_self")close();});
   $("stNext").addEventListener("click",()=>si<ST.length-1?show(si+1):close());
   $("stPrev").addEventListener("click",()=>show(Math.max(0,si-1)));
   addEventListener("keydown",e=>{if(e.key==="Escape")close();});

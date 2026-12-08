@@ -72,7 +72,7 @@ h2 b{font-weight:500}h2 .it{font-size:1.18em;color:var(--oak)}.dark h2 .it{color
 </style>
 <nav class="nav" id="nav"><div class="in">
   <a class="logo" href="#topo"><b>Samuel Abrantes</b><small>Advocacia Criminal</small></a>
-  <div class="m"><a href="#plantao">Plantão 24h</a><a href="#areas">Áreas</a><a href="#mitos">Verdade ou mito</a><a href="#como">Como funciona</a><a href="#sobre">Sobre</a><a href="#duvidas">Dúvidas</a></div>
+  <div class="m"><a href="#plantao">Plantão 24h</a><a href="#areas">Áreas</a><a href="#mitos">Verdade ou mito</a><a href="#caso">Júri</a><a href="#como">Como funciona</a><a href="#sobre">Sobre</a><a href="#duvidas">Dúvidas</a></div>
   <a class="btn b-bone wi" data-wa="Olá, Dr. Samuel! Vim pelo site e preciso de um advogado criminalista.">Plantão 24h</a>
 </div></nav>
 
@@ -257,6 +257,40 @@ details p{color:var(--muted);padding:0 0 18px;font-size:15.5px}
 </div></section>
 
 <style>
+.caso{background:#5e1c1c;color:var(--bone);overflow:hidden}
+.caso .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,80px);align-items:center}
+.caso .ph{position:relative;border-radius:26px;overflow:hidden;box-shadow:0 50px 90px -40px rgba(0,0,0,.8)}
+.caso .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.caso .ph figcaption{position:absolute;left:16px;bottom:16px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;padding:8px 13px;border-radius:99px;background:rgba(248,244,238,.92);color:#3a1212;font-weight:500}
+.caso .eyebrow{color:#f0c9a8}.caso h2 .it{color:#f0c9a8}
+.caso .big{font-weight:200;font-size:clamp(64px,8vw,112px);line-height:.9;margin-top:24px}
+.caso .big small{display:block;font-size:11px;letter-spacing:.34em;text-transform:uppercase;font-weight:400;opacity:.75;margin-top:12px}
+.caso ol{list-style:none;counter-reset:c;margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.caso li{counter-increment:c;display:grid;grid-template-columns:40px 1fr;padding:16px 0;border-top:1px solid rgba(239,233,225,.2);font-size:15.5px;color:rgba(239,233,225,.85)}
+.caso li::before{content:counter(c,upper-roman);font-family:var(--it);font-style:italic;font-size:22px;color:#f0c9a8}
+.caso .q2{font-family:var(--it);font-style:italic;font-size:44px;line-height:1.05;margin:26px 0 6px}
+.caso .fine{font-size:12.5px;opacity:.6;margin-top:16px;max-width:70ch}
+@media(max-width:860px){.caso .in{grid-template-columns:1fr}.caso .ph{max-width:420px}.caso ol{grid-template-columns:1fr}}
+</style>
+<section class="band caso" id="caso"><div class="in">
+  <figure class="ph rv"><img src="sam-juri.jpg" alt="Dr. Samuel Abrantes de beca no plenário do Júri"><figcaption>Júri · São Gonçalo do Amarante</figcaption></figure>
+  <div>
+    <div class="eyebrow rv">No plenário do Júri</div>
+    <h2 class="rv">Um caso de <span class="it">clamor</span> <b>social</b></h2>
+    <p class="lead rv" style="color:rgba(239,233,225,.78)">Chamado para assumir a defesa em um caso ligado à onda de ataques no Rio Grande do Norte, em 2023, que levou ao Tribunal do Júri de São Gonçalo do Amarante um grupo apontado como mandante do crime.</p>
+    <div class="big rv">1.794<small>páginas de processo, lidas uma a uma</small></div>
+    <ol class="rv">
+      <li>Análise minuciosa dos autos e de todos os depoimentos.</li>
+      <li>Antes do plenário, documentos esquecidos no processo foram levados ao Ministério Público.</li>
+      <li>No plenário, a tese de que no Direito Penal não existe responsabilidade objetiva.</li>
+      <li>O júri não condenou o grupo apontado como mandante.</li>
+    </ol>
+    <p class="q2 rv">“A justiça prevaleceu.”</p>
+    <p class="fine rv">Defesa realizada em banca com a Defensoria Pública e outros colegas advogados. Caso divulgado publicamente pelo próprio advogado. Cada caso tem suas particularidades, e resultados anteriores não garantem resultados futuros.</p>
+  </div>
+</div></section>
+
+<style>
 .dc{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,5vw,80px);align-items:start}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
 .tabs button{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:none;font-size:12px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:all .25s}
@@ -339,7 +373,7 @@ details p{color:var(--muted);padding:0 0 18px;font-size:15.5px}
   <div class="big">Samuel <span class="it">Abrantes</span></div>
   <div><b>Escritório</b>Advocacia Criminal · Penal e Processo Penal.<br><span data-txt="oab">Natal/RN</span></div>
   <div><b>Navegue</b><a href="#areas">Áreas de atuação</a><a href="#mitos">Verdade ou mito</a><a href="#plantao">Guia de emergência</a><a href="#docs">Documentos</a><a href="index.html">Página de links</a></div>
-  <div><b>Contato</b><a data-tel href="#">Plantão 24h · <span data-txt="telFmt"></span></a><a data-cfg="igEscritorio" href="#">@s.a.advocaciacriminal</a><a data-cfg="linkedin" href="#">LinkedIn</a></div>
+  <div><b>Contato</b><a data-tel href="#">Plantão 24h · <span data-txt="telFmt"></span></a><a data-cfg="igEscritorio" href="#">@s.a.advocaciacriminal</a><a data-cfg="igPessoal" href="#">@_samuelabrantes</a><a data-cfg="linkedin" href="#">LinkedIn</a></div>
   <div class="lg">© <span data-year></span> Samuel Abrantes · Advocacia Criminal. Conteúdo de caráter informativo, nos termos do Código de Ética e Disciplina da OAB. Cada caso depende de análise individual.</div>
 </div></footer>
 <a class="btn b-navy fab wi" data-wa="Olá, Dr. Samuel! Vim pelo site e preciso de um advogado criminalista." aria-label="WhatsApp"></a>

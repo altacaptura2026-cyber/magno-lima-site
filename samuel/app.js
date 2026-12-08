@@ -6,6 +6,7 @@ const CFG = {
   oab: "",                                // ex.: "OAB/RN 00.000"
   endereco: "Rua Dr. Luiz Felipe Câmara, 55 · Themis Tower, Lagoa Nova, Natal/RN",
   igEscritorio: "https://www.instagram.com/s.a.advocaciacriminal/",
+  igPessoal: "https://www.instagram.com/_samuelabrantes/",
   linkedin: "https://www.linkedin.com/in/samuel-abrantes/"
 };
 /* ============================================== */

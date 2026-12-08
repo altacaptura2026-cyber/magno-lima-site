@@ -23,7 +23,7 @@
 <link rel="apple-touch-icon" href="sam-retrato.jpg">
 <meta name="theme-color" content="#0b0f16">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&family=Instrument+Serif:ital@1&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
 <style>
 /*
 VOICE: editorial, sóbrio e masculino — a mesma família da página da Dra. Deren, no tom grave do Direito Penal.
@@ -53,7 +53,6 @@ h2 b{font-weight:500}h2 .it{font-size:1.2em;color:var(--oak)}.dark h2 .it{color:
 .btn:active{transform:scale(.97)}
 .b-bone{background:var(--bone);color:var(--navy);box-shadow:0 18px 40px -18px rgba(0,0,0,.7)}
 .b-navy{background:var(--navy);color:var(--bone);box-shadow:0 18px 40px -18px rgba(11,15,22,.7)}
-.b-bone::before,.b-navy::before{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(110,160,220,.45),transparent);transform:skewX(-20deg);animation:sweep 3.6s ease-in-out infinite}
 @keyframes sweep{0%,55%{left:-60%}100%{left:130%}}
 .b-line{border:1px solid currentColor;background:none}
 .btn svg{width:19px;height:19px;flex:none}.btn .arr{margin-left:auto;font-weight:300;transition:transform .3s}.btn:hover .arr{transform:translateX(4px)}
@@ -120,7 +119,7 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
   <div class="stand">
     <img src="sam-retrato.jpg" alt="Retrato do Dr. Samuel Abrantes em seu escritório">
     <a class="flag" href="#caso"><small>Caso em destaque</small>Júri · 1.794 páginas →</a>
-    <div class="seal"><svg viewBox="0 0 100 100"><defs><path id="sc" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><circle cx="50" cy="50" r="48" fill="rgba(11,15,22,.55)" stroke="rgba(110,160,220,.6)" stroke-width=".6"/><text font-size="6.6" letter-spacing="2" fill="#f4f6f9" font-family="Outfit,sans-serif"><textPath href="#sc" textLength="234" lengthAdjust="spacing">TÉCNICA · ESTRATÉGIA · SIGILO · DEFESA ·</textPath></text></svg><b>SA</b></div>
+    
   </div>
   <div class="kicker">Advocacia Criminal</div>
   <h1><span class="a"><i>Dr. Samuel</i></span><span class="b"><i>Abrantes</i></span></h1>
@@ -176,6 +175,31 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
 </div>
 
 <style>
+.vids{background:var(--bone);padding:70px 0 60px}
+.vids .hd{padding:0 22px}
+.vrow{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 22px;padding:26px 22px 6px;scrollbar-width:none}.vrow::-webkit-scrollbar{display:none}
+.vc{flex:0 0 74%;max-width:330px;scroll-snap-align:start}
+.vbox{position:relative;border-radius:20px;overflow:hidden;background:#000;aspect-ratio:9/16;box-shadow:0 30px 50px -30px rgba(11,15,22,.6)}
+.vbox video{width:100%;height:100%;object-fit:cover;display:block}
+.vplay{position:absolute;inset:0;display:flex;align-items:flex-end;padding:18px;background:linear-gradient(transparent 55%,rgba(0,0,0,.7));border:0;cursor:pointer;color:#fff;text-align:left;font:inherit}
+.vplay span{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.06em}
+.vplay i{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;flex:none}
+.vplay i::after{content:"";border-left:13px solid #0b0f16;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px}
+.vc h3{font-weight:500;font-size:15px;margin-top:14px;line-height:1.35}
+.vc p{font-size:13.5px;color:var(--muted);margin-top:4px}
+</style>
+<section class="vids" id="videos"><div class="hd">
+  <div class="eyebrow rv">Na voz dele</div>
+  <h2 class="rv">Antes de <span class="it">decidir,</span><br><b>ouça</b></h2>
+  <p class="lead rv">Dois minutos que explicam mais do que qualquer texto. Vídeos gravados pelo próprio Dr. Samuel.</p>
+  </div>
+  <div class="vrow rv">
+    <div class="vc"><div class="vbox"><video src="video-delegacia.mp4" poster="poster-delegacia.jpg" preload="none" playsinline></video><button class="vplay" aria-label="Assistir: Inocente na delegacia sozinho"><span><i></i>Assistir · 1 min</span></button></div><h3>Inocente na delegacia, sozinho?</h3><p>Seus direitos na fase de investigação.</p></div>
+    <div class="vc"><div class="vbox"><video src="video-preventiva.mp4" poster="poster-preventiva.jpg" preload="none" playsinline></video><button class="vplay" aria-label="Assistir: Prisão preventiva não é condenação"><span><i></i>Assistir · 1 min</span></button></div><h3>Prisão preventiva não é condenação</h3><p>O que fazer quando a liberdade está em jogo.</p></div>
+  </div>
+</section>
+
+<style>
 .dest{background:var(--navy);color:var(--bone);padding:8px 0 40px}
 .dest .hd{display:flex;justify-content:space-between;padding:0 22px 16px;font-size:10px;letter-spacing:.32em;text-transform:uppercase}
 .dest .hd span:last-child{opacity:.6}
@@ -216,7 +240,6 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
 .marquee div{display:inline-block;animation:mq 30s linear infinite;font-size:13px;letter-spacing:.35em;text-transform:uppercase}
 .marquee span{margin:0 16px;color:var(--oak)}@keyframes mq{to{transform:translateX(-50%)}}
 </style>
-<div class="marquee" aria-hidden="true"><div>Habeas corpus<span>·</span>Flagrante<span>·</span>Audiência de custódia<span>·</span>Tribunal do Júri<span>·</span>Recursos<span>·</span>Investigação defensiva<span>·</span>Execução penal<span>·</span>Revisão criminal<span>·</span>Assistência à vítima<span>·</span>Habeas corpus<span>·</span>Flagrante<span>·</span>Audiência de custódia<span>·</span>Tribunal do Júri<span>·</span>Recursos<span>·</span>Investigação defensiva<span>·</span>Execução penal<span>·</span>Revisão criminal<span>·</span>Assistência à vítima<span>·</span></div></div>
 
 <style>
 .caso{background:#12284a;color:var(--bone);overflow:hidden}
@@ -293,9 +316,10 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
 
 <style>
 .apres .ph{margin:30px 0 0;border-radius:22px;overflow:hidden;position:relative;box-shadow:0 30px 60px -30px rgba(11,15,22,.6)}
-.apres .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:60% 40%}
+.apres .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:55% 30%}
 .apres .ph figcaption{position:absolute;left:14px;bottom:14px;font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;padding:7px 12px;border-radius:99px;background:rgba(255,255,255,.9);color:var(--navy);font-weight:500}
 .quote{font-family:var(--it);font-style:italic;font-size:30px;line-height:1.15;margin:34px 0 14px;color:var(--navy)}
+.sig2{font-family:"Mrs Saint Delafield",cursive;font-size:46px;line-height:1;color:var(--oak);margin-top:6px;text-transform:none;letter-spacing:0}
 .sig{display:flex;align-items:center;gap:12px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}.sig::before{content:"";width:40px;height:1px;background:var(--oak)}
 .pers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:30px}
 .pers div{border:1px solid var(--line);border-radius:14px;padding:14px 10px;text-align:center;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
@@ -305,9 +329,9 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
   <div class="eyebrow rv">Quem é</div>
   <h2 class="rv">Prazer, <span class="it">Samuel</span></h2>
   <p class="lead rv">Advogado criminalista dedicado a casos de alta complexidade, com ênfase no Tribunal do Júri e nos tribunais superiores. Escritório em Natal/RN, atuação em todo o país.</p>
-  <figure class="ph rv"><img src="sam-stf.jpg" alt="Dr. Samuel Abrantes em Brasília"><figcaption>Brasília · DF</figcaption></figure>
+  <figure class="ph rv"><img src="sam-oab.jpg" alt="Dr. Samuel Abrantes no plenário da OAB/RN"><figcaption>Plenário da OAB/RN</figcaption></figure>
   <p class="quote rv">“Defesa técnica, estratégica e artesanal.”</p>
-  <div class="sig rv">Dr. Samuel Abrantes</div>
+  <div class="sig2 rv">Samuel Abrantes</div>
   <div class="pers rv"><div><b>IBCCRIM</b>Coordenação no RN</div><div><b>OAB/RN</b>Investigação defensiva</div><div><b>UFRN</b>Formação</div></div>
   <p class="lead rv" style="margin-top:22px;font-size:14.5px">Pós-graduado pela ABDConst. Trajetória prática na Polícia Civil, na Defensoria Pública e em escritório criminal de atuação nacional.</p>
 </section>
@@ -477,7 +501,7 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
 <style>
 .end{background:var(--navy);color:var(--bone);padding:0 22px 120px;text-align:center}
 .end .ph{width:calc(100% + 44px);margin:0 -22px;height:420px;position:relative}
-.end .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;-webkit-mask-image:linear-gradient(transparent,#000 22%,#000 55%,transparent 96%);mask-image:linear-gradient(transparent,#000 22%,#000 55%,transparent 96%);opacity:.9}
+.end .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;-webkit-mask-image:linear-gradient(transparent,#000 22%,#000 55%,transparent 96%);mask-image:linear-gradient(transparent,#000 22%,#000 55%,transparent 96%);opacity:.9}
 .end h2{margin-top:-70px;position:relative}
 .end .lead{margin:0 auto 26px}
 .end .fine{font-size:11.5px;opacity:.5;margin-top:34px;line-height:1.7}
@@ -486,7 +510,7 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
 .dock.on{transform:translate(-50%,0)}.dock .btn{min-height:52px}.b-tel{background:#2f7a4c;color:#fff;padding:0}.b-tel svg{width:22px;height:22px}
 </style>
 <footer class="end">
-  <div class="ph"><img src="sam-retrato.jpg" alt=""></div>
+  <div class="ph"><img src="still-a.jpg" alt=""></div>
   <h2 class="rv">Vamos <span class="it">conversar?</span></h2>
   <p class="lead rv">Conte o que aconteceu. Em sigilo, você sai da conversa sabendo quais são os próximos passos.</p>
   <div class="stack">
@@ -508,12 +532,12 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
 
   /* DESTAQUES */
   const ST=[
-    {n:"Júri",img:"sam-juri.jpg",pos:"50% 8%",k:"Tribunal do Júri",t:"1.794 páginas. Uma tese.",p:"No plenário de São Gonçalo do Amarante, a defesa sustentou que ninguém paga pelo erro de outro. O júri não condenou o grupo apontado como mandante.",b:"Ver o caso",h:()=>"#caso"},
-    {n:"Plantão 24h",img:"sam-tribuna-v.jpg",pos:"46% 0",k:"Plantão 24h",t:"Prisão não espera horário.",p:"Flagrante, delegacia, audiência de custódia: o atendimento é 24 horas, inclusive fins de semana e feriados.",b:"Chamar agora",h:()=>waLink("Olá, Dr. Samuel! Vi o plantão 24h na página e preciso de atendimento agora.")},
-    {n:"Quem é",img:"sam-stf.jpg",pos:"62% 40%",k:"Quem é",t:"Penal e Processo Penal.",p:"Coordena o IBCCRIM no Rio Grande do Norte e integra a Comissão de Investigação Defensiva da OAB/RN.",b:"Conhecer a trajetória",h:()=>"site.html#sobre"},
-    {n:"Brasília",img:"stf.jpg",pos:"50% 50%",k:"Instâncias",t:"Até a última instância.",p:"Recursos e habeas corpus nos tribunais do Rio Grande do Norte e nos tribunais superiores, em Brasília.",b:"Ver áreas de atuação",h:()=>"site.html#areas"},
-    {n:"Sigilo",img:"sam-tribuna.jpg",pos:"70% 30%",k:"Sigilo",t:"Fica entre vocês.",p:"O sigilo profissional é dever do advogado e uma garantia sua. Converse sem medo.",b:"Conversar em sigilo",h:()=>waLink("Olá, Dr. Samuel! Gostaria de conversar sobre uma situação, em sigilo.")},
-    {n:"Onde",img:"sam-stf.jpg",pos:"30% 60%",k:"Onde atende",t:"Themis Tower, Lagoa Nova.",p:"Escritório em Natal/RN, com atuação em todo o país.",b:"Como chegar",h:()=>document.querySelector("[data-maps]").href}
+    {n:"Júri",img:"juri-banca.jpg",pos:"55% 30%",k:"Tribunal do Júri",t:"1.794 páginas. Uma tese.",p:"No plenário de São Gonçalo do Amarante, a defesa sustentou que ninguém paga pelo erro de outro. O júri não condenou o grupo apontado como mandante.",b:"Ver o caso",h:()=>"#caso"},
+    {n:"Plantão 24h",img:"still-b.jpg",pos:"50% 30%",k:"Plantão 24h",t:"Prisão não espera horário.",p:"Flagrante, delegacia, audiência de custódia: o atendimento é 24 horas, inclusive fins de semana e feriados.",b:"Chamar agora",h:()=>waLink("Olá, Dr. Samuel! Vi o plantão 24h na página e preciso de atendimento agora.")},
+    {n:"Quem é",img:"sam-oab.jpg",pos:"55% 22%",k:"Quem é",t:"Penal e Processo Penal.",p:"Coordena o IBCCRIM no Rio Grande do Norte e integra a Comissão de Investigação Defensiva da OAB/RN.",b:"Conhecer a trajetória",h:()=>"site.html#sobre"},
+    {n:"Brasília",img:"sam-stf.jpg",pos:"62% 45%",k:"Instâncias",t:"Até a última instância.",p:"Recursos e habeas corpus nos tribunais do Rio Grande do Norte e nos tribunais superiores, em Brasília.",b:"Ver áreas de atuação",h:()=>"site.html#areas"},
+    {n:"Sigilo",img:"still-a.jpg",pos:"50% 30%",k:"Sigilo",t:"Fica entre vocês.",p:"O sigilo profissional é dever do advogado e uma garantia sua. Converse sem medo.",b:"Conversar em sigilo",h:()=>waLink("Olá, Dr. Samuel! Gostaria de conversar sobre uma situação, em sigilo.")},
+    {n:"Onde",img:"sam-tribuna-v.jpg",pos:"46% 10%",k:"Onde atende",t:"Themis Tower, Lagoa Nova.",p:"Escritório em Natal/RN, com atuação em todo o país.",b:"Como chegar",h:()=>document.querySelector("[data-maps]").href}
   ];
   $("sts").innerHTML=ST.map((s,i)=>'<button class="stb" data-i="'+i+'"><span class="r"><span><img src="'+s.img+'" alt="" style="object-position:'+s.pos+'"></span></span>'+s.n+'</button>').join("");
   let si=0,tm;
@@ -591,6 +615,8 @@ h1 .b i{font-size:clamp(36px,10.6vw,56px);letter-spacing:.12em;font-weight:200;m
   const du=()=>{const ck=[...$("chk").querySelectorAll("input")],ok=ck.filter(c=>c.checked).map(c=>c.value),no=ck.filter(c=>!c.checked).map(c=>c.value);$("cnt").textContent=ok.length+" de "+ck.length+" separados";$("sendDocs").href=waLink("Olá, Dr. Samuel! Meu caso é: "+cur+".\nJá tenho: "+(ok.join(", ")||"nenhum ainda")+".\nFalta: "+(no.join(", ")||"nada")+".");};
   const dd=()=>{$("tabs").innerHTML=Object.keys(DOCS).map(k=>'<button aria-pressed="'+(k===cur)+'">'+k+'</button>').join("");$("chk").innerHTML=DOCS[cur].map(d=>'<label><input type="checkbox" value="'+d+'"><span>'+d+'</span></label>').join("");du();};
   $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cur=b.textContent;dd();}});$("chk").addEventListener("change",du);dd();
+  
+  document.querySelectorAll(".vplay").forEach(b=>b.addEventListener("click",()=>{const v=b.parentElement.querySelector("video");document.querySelectorAll(".vbox video").forEach(o=>{if(o!==v)o.pause()});v.controls=true;b.remove();v.play().catch(()=>{});}));
   revealAll();
 }
 </script>

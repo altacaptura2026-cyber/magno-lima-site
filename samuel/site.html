@@ -68,7 +68,8 @@ h2 b{font-weight:500}h2 .it{font-size:1.18em;color:var(--oak)}.dark h2 .it{color
 .logo{margin-right:auto;line-height:1;text-transform:uppercase}.logo b{display:block;font-weight:400;letter-spacing:.16em;font-size:17px}.logo small{font-size:9px;letter-spacing:.5em;opacity:.65}
 .nav .m{display:flex;gap:26px;font-size:11.5px;letter-spacing:.24em;text-transform:uppercase}.nav .m a{opacity:.75;transition:opacity .2s}.nav .m a:hover{opacity:1}
 .nav .btn{min-height:44px;padding:0 18px;font-size:11.5px}
-@media(max-width:900px){.nav .m{display:none}}
+.nav .m a,.logo b,.nav .btn{white-space:nowrap}.nav .m{gap:20px}
+@media(max-width:1180px){.nav .m{display:none}}
 </style>
 <nav class="nav" id="nav"><div class="in">
   <a class="logo" href="#topo"><b>Samuel Abrantes</b><small>Advocacia Criminal</small></a>
@@ -83,6 +84,8 @@ h2 b{font-weight:500}h2 .it{font-size:1.18em;color:var(--oak)}.dark h2 .it{color
 .hero .ph img{width:100%;height:100%;object-fit:cover;object-position:68% 20%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%),linear-gradient(transparent 60%,#000);mask-image:linear-gradient(90deg,transparent 0,#000 34%);animation:photo 2.4s cubic-bezier(.2,.7,.2,1) both}
 .hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 62%,var(--navy))}
 @keyframes photo{from{transform:scale(1.07);opacity:0}}
+.hcase{display:inline-flex;gap:12px;align-items:center;margin-top:18px;padding:9px 16px;border-radius:99px;background:rgba(94,28,28,.85);border:1px solid rgba(240,201,168,.45);font-size:13px;color:#efe9e1;animation:fade 1s .6s both}.hcase b{font-weight:500;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:#f0c9a8}.hcase:hover{border-color:#f0c9a8}
+@media(max-width:560px){.hcase{font-size:12px;flex-wrap:wrap;gap:4px 10px;border-radius:16px}}
 .hero .tx{position:relative;z-index:2;max-width:1160px;margin:0 auto;width:100%;padding:140px 0 72px}
 .hero .k{font-size:11px;letter-spacing:.5em;color:var(--oak2);text-transform:uppercase}
 .hero h1{font-weight:300;line-height:.92;margin:18px 0 22px;text-transform:uppercase}
@@ -104,6 +107,7 @@ h2 b{font-weight:500}h2 .it{font-size:1.18em;color:var(--oak)}.dark h2 .it{color
   <div class="ph"><img src="sam-tribuna.jpg" alt="Dr. Samuel Abrantes durante sustentação na tribuna"></div>
   <div class="tx">
     <div class="k">Advocacia Criminal · Natal/RN · Plantão 24h</div>
+    <a class="hcase" href="#caso"><b>Caso em destaque</b>Júri em São Gonçalo do Amarante · 1.794 páginas →</a>
     <h1><span class="a"><i>Samuel</i></span><span class="b"><i>Abrantes</i></span></h1>
     <p class="tag">Defesa técnica, estratégica e artesanal, quando a liberdade está em jogo.</p>
     <div class="row">
@@ -120,6 +124,51 @@ h2 b{font-weight:500}h2 .it{font-size:1.18em;color:var(--oak)}.dark h2 .it{color
 .marquee span{margin:0 18px;color:var(--oak)}@keyframes mq{to{transform:translateX(-50%)}}
 </style>
 <div class="marquee" aria-hidden="true"><div>Habeas corpus<span>·</span>Flagrante<span>·</span>Audiência de custódia<span>·</span>Tribunal do Júri<span>·</span>Recursos<span>·</span>Investigação defensiva<span>·</span>Execução penal<span>·</span>Revisão criminal<span>·</span>Assistência à vítima<span>·</span>Habeas corpus<span>·</span>Flagrante<span>·</span>Audiência de custódia<span>·</span>Tribunal do Júri<span>·</span>Recursos<span>·</span>Investigação defensiva<span>·</span>Execução penal<span>·</span>Revisão criminal<span>·</span>Assistência à vítima<span>·</span></div></div>
+
+<style>
+.caso{background:#5e1c1c;color:var(--bone);overflow:hidden}
+.caso .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,80px);align-items:center}
+.caso .ph{position:relative;border-radius:26px;overflow:hidden;box-shadow:0 50px 90px -40px rgba(0,0,0,.8)}
+.caso .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.caso .ph figcaption{position:absolute;left:16px;bottom:16px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;padding:8px 13px;border-radius:99px;background:rgba(248,244,238,.92);color:#3a1212;font-weight:500}
+.caso .eyebrow{color:#f0c9a8}.caso h2 .it{color:#f0c9a8}
+.caso .big{font-weight:200;font-size:clamp(64px,8vw,112px);line-height:.9;margin-top:24px}
+.caso .big small{display:block;font-size:11px;letter-spacing:.34em;text-transform:uppercase;font-weight:400;opacity:.75;margin-top:12px}
+.caso ol{list-style:none;counter-reset:c;margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.caso li{counter-increment:c;display:grid;grid-template-columns:40px 1fr;padding:16px 0;border-top:1px solid rgba(239,233,225,.2);font-size:15.5px;color:rgba(239,233,225,.85)}
+.caso li::before{content:counter(c,upper-roman);font-family:var(--it);font-style:italic;font-size:22px;color:#f0c9a8}
+.caso .q2{font-family:var(--it);font-style:italic;font-size:44px;line-height:1.05;margin:26px 0 6px}
+.caso .press{margin-top:30px}
+.caso .press small.h{font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:#f0c9a8;display:block;margin-bottom:10px}
+.caso .pc{display:grid;grid-template-columns:1fr auto;gap:2px 14px;align-items:center;padding:16px 18px;border:1px solid rgba(239,233,225,.22);border-radius:16px;margin-bottom:8px;background:rgba(0,0,0,.12);transition:border-color .25s,transform .25s;text-decoration:none}
+.caso .pc:hover{border-color:#f0c9a8;transform:translateY(-2px)}
+.caso .pc b{font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:500}.caso .pc span{grid-column:1;font-size:14.5px;color:rgba(239,233,225,.8);line-height:1.4}
+.caso .pc i{grid-row:1/3;grid-column:2;font-style:normal;color:#f0c9a8}
+.caso .fine{font-size:12.5px;opacity:.6;margin-top:16px;max-width:70ch}
+@media(max-width:860px){.caso .in{grid-template-columns:1fr}.caso .ph{max-width:420px}.caso ol{grid-template-columns:1fr}}
+</style>
+<section class="band caso" id="caso"><div class="in">
+  <figure class="ph rv"><img src="sam-juri.jpg" alt="Dr. Samuel Abrantes de beca no plenário do Júri"><figcaption>Júri · São Gonçalo do Amarante</figcaption></figure>
+  <div>
+    <div class="eyebrow rv">Caso em destaque · Tribunal do Júri</div>
+    <h2 class="rv">Um caso de <span class="it">clamor</span> <b>social</b></h2>
+    <p class="lead rv" style="color:rgba(239,233,225,.78)">Chamado para assumir a defesa em um caso ligado à onda de ataques no Rio Grande do Norte, em 2023, que levou ao Tribunal do Júri de São Gonçalo do Amarante um grupo apontado como mandante do crime.</p>
+    <div class="big rv">1.794<small>páginas de processo, lidas uma a uma</small></div>
+    <ol class="rv">
+      <li>Análise minuciosa dos autos e de todos os depoimentos.</li>
+      <li>Antes do plenário, documentos esquecidos no processo foram levados ao Ministério Público.</li>
+      <li>No plenário, a tese de que no Direito Penal não existe responsabilidade objetiva.</li>
+      <li>O júri não condenou o grupo apontado como mandante.</li>
+    </ol>
+    <div class="press rv"><small class="h">Repercussão na imprensa</small>
+    <a class="pc" href="https://agorarn.com.br/ultimas/policial-penal-que-estava-de-folga-e-morto-apos-troca-de-tiros-na-grande-natal/" target="_blank" rel="noopener"><b>Agora RN · 18/03/2023</b><span>O crime em São Gonçalo do Amarante, durante a onda de ataques</span><i>↗</i></a>
+    <a class="pc" href="https://www.tnh1.com.br/noticia/nid/policial-penal-e-morto-em-mais-uma-noite-de-atentados-no-rio-grande-do-norte/" target="_blank" rel="noopener"><b>Folhapress · 18/03/2023</b><span>Cobertura nacional da quinta noite de atentados no RN</span><i>↗</i></a>
+    <a class="pc" href="https://www.conjur.com.br/?p=337948" target="_blank" rel="noopener"><b>ConJur · 18/03/2023</b><span>A escalada de ataques e as mais de cem prisões no estado</span><i>↗</i></a>
+  </div>
+  <p class="q2 rv">“A justiça prevaleceu.”</p>
+    <p class="fine rv">Defesa realizada em banca com a Defensoria Pública e outros colegas advogados. Caso divulgado publicamente pelo próprio advogado. Cada caso tem suas particularidades, e resultados anteriores não garantem resultados futuros.</p>
+  </div>
+</div></section>
 
 <style>
 .ar2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:48px}
@@ -253,51 +302,6 @@ details p{color:var(--muted);padding:0 0 18px;font-size:15.5px}
       <div><b><span data-count="9">9</span></b><span>frentes no Direito Penal</span></div>
       <div><b><i style="font-size:.7em">Todas</i></b><span>as instâncias, até Brasília</span></div>
     </div>
-  </div>
-</div></section>
-
-<style>
-.caso{background:#5e1c1c;color:var(--bone);overflow:hidden}
-.caso .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,80px);align-items:center}
-.caso .ph{position:relative;border-radius:26px;overflow:hidden;box-shadow:0 50px 90px -40px rgba(0,0,0,.8)}
-.caso .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
-.caso .ph figcaption{position:absolute;left:16px;bottom:16px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;padding:8px 13px;border-radius:99px;background:rgba(248,244,238,.92);color:#3a1212;font-weight:500}
-.caso .eyebrow{color:#f0c9a8}.caso h2 .it{color:#f0c9a8}
-.caso .big{font-weight:200;font-size:clamp(64px,8vw,112px);line-height:.9;margin-top:24px}
-.caso .big small{display:block;font-size:11px;letter-spacing:.34em;text-transform:uppercase;font-weight:400;opacity:.75;margin-top:12px}
-.caso ol{list-style:none;counter-reset:c;margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
-.caso li{counter-increment:c;display:grid;grid-template-columns:40px 1fr;padding:16px 0;border-top:1px solid rgba(239,233,225,.2);font-size:15.5px;color:rgba(239,233,225,.85)}
-.caso li::before{content:counter(c,upper-roman);font-family:var(--it);font-style:italic;font-size:22px;color:#f0c9a8}
-.caso .q2{font-family:var(--it);font-style:italic;font-size:44px;line-height:1.05;margin:26px 0 6px}
-.caso .press{margin-top:30px}
-.caso .press small.h{font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:#f0c9a8;display:block;margin-bottom:10px}
-.caso .pc{display:grid;grid-template-columns:1fr auto;gap:2px 14px;align-items:center;padding:16px 18px;border:1px solid rgba(239,233,225,.22);border-radius:16px;margin-bottom:8px;background:rgba(0,0,0,.12);transition:border-color .25s,transform .25s;text-decoration:none}
-.caso .pc:hover{border-color:#f0c9a8;transform:translateY(-2px)}
-.caso .pc b{font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:500}.caso .pc span{grid-column:1;font-size:14.5px;color:rgba(239,233,225,.8);line-height:1.4}
-.caso .pc i{grid-row:1/3;grid-column:2;font-style:normal;color:#f0c9a8}
-.caso .fine{font-size:12.5px;opacity:.6;margin-top:16px;max-width:70ch}
-@media(max-width:860px){.caso .in{grid-template-columns:1fr}.caso .ph{max-width:420px}.caso ol{grid-template-columns:1fr}}
-</style>
-<section class="band caso" id="caso"><div class="in">
-  <figure class="ph rv"><img src="sam-juri.jpg" alt="Dr. Samuel Abrantes de beca no plenário do Júri"><figcaption>Júri · São Gonçalo do Amarante</figcaption></figure>
-  <div>
-    <div class="eyebrow rv">No plenário do Júri</div>
-    <h2 class="rv">Um caso de <span class="it">clamor</span> <b>social</b></h2>
-    <p class="lead rv" style="color:rgba(239,233,225,.78)">Chamado para assumir a defesa em um caso ligado à onda de ataques no Rio Grande do Norte, em 2023, que levou ao Tribunal do Júri de São Gonçalo do Amarante um grupo apontado como mandante do crime.</p>
-    <div class="big rv">1.794<small>páginas de processo, lidas uma a uma</small></div>
-    <ol class="rv">
-      <li>Análise minuciosa dos autos e de todos os depoimentos.</li>
-      <li>Antes do plenário, documentos esquecidos no processo foram levados ao Ministério Público.</li>
-      <li>No plenário, a tese de que no Direito Penal não existe responsabilidade objetiva.</li>
-      <li>O júri não condenou o grupo apontado como mandante.</li>
-    </ol>
-    <div class="press rv"><small class="h">Repercussão na imprensa</small>
-    <a class="pc" href="https://agorarn.com.br/ultimas/policial-penal-que-estava-de-folga-e-morto-apos-troca-de-tiros-na-grande-natal/" target="_blank" rel="noopener"><b>Agora RN · 18/03/2023</b><span>O crime em São Gonçalo do Amarante, durante a onda de ataques</span><i>↗</i></a>
-    <a class="pc" href="https://www.tnh1.com.br/noticia/nid/policial-penal-e-morto-em-mais-uma-noite-de-atentados-no-rio-grande-do-norte/" target="_blank" rel="noopener"><b>Folhapress · 18/03/2023</b><span>Cobertura nacional da quinta noite de atentados no RN</span><i>↗</i></a>
-    <a class="pc" href="https://www.conjur.com.br/?p=337948" target="_blank" rel="noopener"><b>ConJur · 18/03/2023</b><span>A escalada de ataques e as mais de cem prisões no estado</span><i>↗</i></a>
-  </div>
-  <p class="q2 rv">“A justiça prevaleceu.”</p>
-    <p class="fine rv">Defesa realizada em banca com a Defensoria Pública e outros colegas advogados. Caso divulgado publicamente pelo próprio advogado. Cada caso tem suas particularidades, e resultados anteriores não garantem resultados futuros.</p>
   </div>
 </div></section>
 
